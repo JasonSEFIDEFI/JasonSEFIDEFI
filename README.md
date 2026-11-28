@@ -1,4 +1,8 @@
-# SEFI Research Program
+# SEFI Research — Scientific Engineering and Field Integration
+
+**SEFI Research — Scientific Engineering and Field Integration**
+
+Broad scientific and engineering research spanning computational physics, photonics, quantum information, scientific software, and applied engineering. The original Single Entity Field Interpretation is a specific research hypothesis within this broader program; its historical terminology and mathematical definitions are retained.
 Jason Duran Dutton
 
 **BSIT → MSIT academic pathway | Independent researcher | Scientific software**
