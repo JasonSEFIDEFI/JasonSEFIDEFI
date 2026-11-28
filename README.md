@@ -20,7 +20,7 @@ I am building a path from information technology and scientific software toward 
 
 My preparation priorities include programming, algorithms, data analysis, calculus, linear algebra, differential equations, and theoretical physics. These are development goals; my current enrollment is in the bachelor's program, and doctoral study is a future goal.
 
-[Education and academic pathway](https://github.com/JasonSEFIDEFI/CV-/blob/main/ACADEMIC-PATHWAY.md) · [Current master résumé](https://github.com/JasonSEFIDEFI/CV-/blob/main/master-resume/Jason_Duran_Dutton_Master_Resume.pdf)
+[Education and academic pathway](https://github.com/JasonSEFIDEFI/CV-/blob/main/ACADEMIC-PATHWAY.md) · **[Photonics laboratory résumé (PDF)](https://github.com/JasonSEFIDEFI/CV-/blob/main/master-resume/Jason_Duran_Dutton_Master_Resume.pdf)**
 
 ## Independent research and software
 
