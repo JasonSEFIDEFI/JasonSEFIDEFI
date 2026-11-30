@@ -1,43 +1,40 @@
-# SEFI Research — Scientific Engineering and Field Integration
+# Jason Duran Dutton
 
-**SEFI Research — Scientific Engineering and Field Integration**
+I'm an industrial electrician by trade, an IT student, and an independent researcher. I've spent much of my life figuring out how things work. Now I'm applying that same curiosity to mathematics, physics, photonics, and quantum computing.
 
-Broad scientific and engineering research spanning computational physics, photonics, quantum information, scientific software, and applied engineering. The original Single Entity Field Interpretation is a specific research hypothesis within this broader program; its historical terminology and mathematical definitions are retained.
-Jason Duran Dutton
+I'm interested in what we can learn and what we can build with that knowledge. I don't have all the answers, and I don't pretend to. I want to contribute something useful to the advancement of human knowledge and technology.
 
-**BSIT → MSIT academic pathway | Independent researcher | Scientific software**
+I call this work **SEFI — Scientific Engineering and Field Integration**. You'll find my mathematics, code, experiments, manuscripts, and research ideas here, including my original Single Entity Field Interpretation hypothesis.
 
-## Featured photonics research
+If you find something interesting, something I've overlooked, or something I've gotten wrong, I'd like to hear from you. I'm looking for people to work with, not just people who agree with me.
+
+## What I'm working on
+
+Right now, much of my attention is on photonics and quantum information. I'm interested in whether geometry can help us encode, protect, and recover information. I use numerical experiments and established models to test those ideas.
 
 - **[SEFI Photonics Workbench](https://github.com/JasonSEFIDEFI/SEFI_QEC_Stack/tree/research/photonic-workbench)** — interactive, locally runnable Python simulator for single-photon dual-rail encoding and recovery. Explore timing drift, phase, loss and mixing, and compare the saddle decoder with the matched flat and bypass controls.
 - **[Coherent Saddle Encoding and Displacement Recovery: Residual-State Criteria and Timing Limits](https://github.com/JasonSEFIDEFI/SEFI-Manuscripts/blob/cfb09bd14cdd97e31185a3328c46174ccb279b31/Conjugate_Phase_Geometry_AIP_Advances.pdf)** — latest manuscript package, posted November 26, 2026. It gives a residual-state recovery criterion, a conditional two-oscillator model, and timing limits. The optical mapping is a proposal. The public copy is prepared for possible editorial replacement and does not establish acceptance. [Source and numerical checks](https://github.com/JasonSEFIDEFI/SEFI-Manuscripts/blob/cfb09bd14cdd97e31185a3328c46174ccb279b31/README.txt).
 
 The exact common-displacement result is consistent with established subsystem protection. The matched controls do not establish a curvature advantage or a hardware demonstration.
 
-## Current education
+You can also [try my photonics workbench in your browser](https://sefi-photonics-workbench.jasondurandutton.chatgpt.site/).
 
-I am enrolled at **American InterContinental University (AIU)**, currently pursuing the **Bachelor of Science in Information Technology (BSIT)**, with the intention of continuing directly through the **Master of Science in Information Technology (MSIT)**. My academic plan does **not** end with the bachelor's degree.
+## My education and where I'm headed
 
-## Long-term goal: a PhD in computational physics
+I'm currently pursuing a Bachelor of Science in Information Technology at American InterContinental University. My goal is to continue into graduate study in physics and eventually earn a doctorate.
 
-I am building a path from information technology and scientific software toward advanced study in computational physics. My BSIT-to-MSIT academic pathway supports the computing foundation I want to bring to future research, alongside further preparation in mathematics, numerical methods, and physics.
+I come from a background in industrial electrical maintenance, troubleshooting, and commissioning. I enjoy bringing that practical approach to scientific research: work through the mathematics, build something, test it, and find out what actually works.
 
-My preparation priorities include programming, algorithms, data analysis, calculus, linear algebra, differential equations, and theoretical physics. These are development goals; my current enrollment is in the bachelor's program, and doctoral study is a future goal.
+[Education and academic pathway](https://github.com/JasonSEFIDEFI/CV-/blob/main/ACADEMIC-PATHWAY.md) · **[My résumé (PDF)](https://github.com/JasonSEFIDEFI/CV-/blob/main/master-resume/Jason_Duran_Dutton_Master_Resume.pdf)**
 
-[Education and academic pathway](https://github.com/JasonSEFIDEFI/CV-/blob/main/ACADEMIC-PATHWAY.md) · **[Photonics laboratory résumé (PDF)](https://github.com/JasonSEFIDEFI/CV-/blob/main/master-resume/Jason_Duran_Dutton_Master_Resume.pdf)**
-
-## Independent research and software
-
-I develop SEFI, DEFI, and GWFM research proposals and Python-based tools for exploring explicit mathematical models. My workflow combines AI-assisted development, reference benchmarks, automated tests, numerical convergence checks, saved configurations, and clear accounts of limitations.
+## Explore my work
 
 - [SEFI-PY](https://github.com/JasonSEFIDEFI/SEFI-PY): scientific computing, simulations, visualization, and reproducibility tools.
 - [Research portfolio](https://github.com/JasonSEFIDEFI/Research): mathematical research, assumptions, evidence, and academic direction.
 - [SEFI_QEC_Stack](https://github.com/JasonSEFIDEFI/SEFI_QEC_Stack): quantum-error-correction research prototypes and reference benchmarks.
 - [SEFI-Voxel](https://github.com/JasonSEFIDEFI/SEFI-Voxel): voxel and phase-control prototypes with design documents.
 
-My professional background includes industrial electrical maintenance, fault isolation, and pilot-process commissioning. I bring that emphasis on explicit requirements, diagnostic tests, and verification to software and computational research.
-
-The research is independent work accompanying my studies. Model calculations and proposed interpretations remain distinct from experimentally established physical results.
+I use AI-assisted development, mathematical derivations, reference benchmarks, and numerical tests. I try to make the work reproducible so others can check it for themselves. A successful simulation is not the same as experimental proof, and I keep that distinction in my research.
 
 **Location:** Castlewood, Virginia, USA  
 **Contact:** [sefidefi@outlook.com](mailto:sefidefi@outlook.com) · [LinkedIn](https://www.linkedin.com/in/jasondurandutton)
