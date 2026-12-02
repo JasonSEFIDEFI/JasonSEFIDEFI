@@ -1,5 +1,9 @@
 # Jason Duran Dutton
 
+<p align="center">
+  <img src="assets/jason-dutton-headshot.png" alt="Jason Duran Dutton" width="320" />
+</p>
+
 I'm an industrial electrician by trade, an IT student, and an independent researcher. I've spent much of my life figuring out how things work. Now I'm applying that same curiosity to mathematics, physics, photonics, and quantum computing.
 
 I'm interested in what we can learn and what we can build with that knowledge. I don't have all the answers, and I don't pretend to. I want to contribute something useful to the advancement of human knowledge and technology.
