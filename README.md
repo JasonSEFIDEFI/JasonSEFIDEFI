@@ -4,6 +4,17 @@
   <img src="assets/jason-dutton-headshot.png" alt="Jason Duran Dutton" width="320" />
 </p>
 
+## Where my research is now
+
+My current focus is exact mathematical physics: constrained Hamiltonian dynamics, geometric realizability and the conditions under which a compatible state can persist. I started with geometric field hypotheses, moved through simulations and stability mathematics, and am now testing the foundations themselves. I want the mathematics to determine what survives.
+
+The latest published milestone establishes a conditional canonical reconstruction in the investigated worldline model. My subsequent local calculations recovered an inadmissible branch, gamma = −K, and excluded 25 tested rational parameter slices. I am now working toward complete boundary and exceptional-case classification. General persistent existence and physical validation remain open.
+
+[Current mathematical research and roadmap](https://github.com/JasonSEFIDEFI/SEFI-PY/pull/14) · [Published foundational milestone](https://github.com/JasonSEFIDEFI/SEFI-PY/blob/0f573a96e0842ef78ec21064ded28ec2c9f3242f/research/foundational_audit/CP098/CHECKPOINT_R29FB_2026-12-01.md)
+
+The current model assumes a geometric background. Physical emergence and experimental validation have not been established.
+
+
 I'm an industrial electrician by trade, an IT student, and an independent researcher. I've spent much of my life figuring out how things work. Now I'm applying that same curiosity to mathematics, physics, photonics, and quantum computing.
 
 I'm interested in what we can learn and what we can build with that knowledge. I don't have all the answers, and I don't pretend to. I want to contribute something useful to the advancement of human knowledge and technology.
