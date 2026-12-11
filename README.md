@@ -42,6 +42,12 @@ I come from a background in industrial electrical maintenance, troubleshooting, 
 
 [Education and academic pathway](https://github.com/JasonSEFIDEFI/CV-/blob/main/ACADEMIC-PATHWAY.md) · **[My résumé (PDF)](https://github.com/JasonSEFIDEFI/CV-/blob/main/master-resume/Jason_Duran_Dutton_Master_Resume.pdf)**
 
+## SEFI — Illustrated Edition
+
+[Read or download the illustrated book (PDF)](https://github.com/JasonSEFIDEFI/Publishing-V-Drive-Content/blob/main/books/Book%201%20Basic%20SEFI/12-11-2026%20Basic%20SEFI/SEFI%20-%20Illustrated%20Edition.pdf) — posted December 11, 2026. [Edition details and 21 illustrations](https://github.com/JasonSEFIDEFI/Publishing-V-Drive-Content/tree/main/books/Book%201%20Basic%20SEFI/12-11-2026%20Basic%20SEFI) · [Earlier textbook editions](https://github.com/JasonSEFIDEFI/Publishing-V-Drive-Content/blob/main/books/Book%201%20Basic%20SEFI/README.md).
+
+An illustrated author manuscript presenting the original Single Entity Field Interpretation and conceptual field models. Current mathematical results and their assumptions remain documented separately in SEFI-PY.
+
 ## Explore my work
 
 - [SEFI-PY](https://github.com/JasonSEFIDEFI/SEFI-PY): scientific computing, simulations, visualization, and reproducibility tools.
