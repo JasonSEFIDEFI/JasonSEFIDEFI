@@ -27,10 +27,9 @@ If you find something interesting, something I've overlooked, or something I've 
 
 ## What I'm working on
 
-Right now, much of my attention is on photonics and quantum information. I'm interested in whether geometry can help us encode, protect, and recover information. I use numerical experiments and established models to test those ideas.
+My current quantum information research investigates how encoding geometry and disturbances jointly affect optimal recovery. The mathematical results and reproducible verification scripts are available for independent evaluation.
 
-
-The exact common-displacement result is consistent with established subsystem protection. The matched controls do not establish a curvature advantage or a hardware demonstration.
+**[Geometry as a Design Principle for Scalable Quantum Error Correction](https://github.com/JasonSEFIDEFI/Research/tree/main/Geometric-QEC)** — December 2026 perspective article, prepared for faculty review. The research overview is public; the PDF deposit is pending. No peer review, institutional endorsement or demonstrated hardware scaling advantage is claimed.
 
 
 ## My education and where I'm headed
