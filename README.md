@@ -1,35 +1,36 @@
-> **Current research — December 2026:** [Geometry-dependent quantum recovery: start here](https://github.com/JasonSEFIDEFI/Research/blob/main/QUANTUM-RECOVERY.md). Includes exact results, frozen computational evidence and Windows/Linux/macOS reproduction instructions. Working research, not peer-reviewed or institutionally endorsed.
-
 # Jason Duran Dutton
 
 <p align="center">
-  <img src="assets/jason-dutton-headshot.png" alt="Jason Duran Dutton" width="320" />
+  <img src="assets/jason-dutton-headshot.png" alt="Jason Duran Dutton" width="240" />
 </p>
 
-## Where my research is now
+## SEFI — Scientific Engineering and Field Integration
 
-My current focus is exact mathematical physics: constrained Hamiltonian dynamics, geometric realizability and the conditions under which a compatible state can persist. I started with geometric field hypotheses, moved through simulations and stability mathematics, and am now testing the foundations themselves. I want the mathematics to determine what survives.
+**Can simple mathematical rules explain how geometry, distinguishable structures and interactions arise? And can understanding those rules help us build better technology?**
 
-The latest published milestone establishes a conditional canonical reconstruction in the investigated worldline model. My subsequent local calculations recovered an inadmissible branch, gamma = −K, and excluded 25 tested rational parameter slices. I am now working toward complete boundary and exceptional-case classification. General persistent existence and physical validation remain open.
+That is what I am trying to find out. I'm an industrial electrician by trade, an IT student and an independent researcher. I want to understand how things work, from the mathematical foundations of physics to practical engineering. I use mathematics, scientific software and computational experiments to find out which ideas survive testing.
 
-[Current mathematical research and roadmap](https://github.com/JasonSEFIDEFI/SEFI-PY/pull/14) · [Published foundational milestone](https://github.com/JasonSEFIDEFI/SEFI-PY/blob/0f573a96e0842ef78ec21064ded28ec2c9f3242f/research/foundational_audit/CP098/CHECKPOINT_R29FB_2026-12-01.md)
+[**Start here: the complete research programme**](https://github.com/JasonSEFIDEFI/Research/blob/main/RESEARCH_PROGRAMME.md) · [Evidence register](https://github.com/JasonSEFIDEFI/Research/blob/main/EVIDENCE_REGISTER.md) · [Publication status](https://github.com/JasonSEFIDEFI/Research/blob/main/PUBLICATION_REGISTER.md) · [Research methodology](https://github.com/JasonSEFIDEFI/Research/blob/main/RESEARCH_METHODOLOGY.md)
 
-The current model assumes a geometric background. Physical emergence and experimental validation have not been established.
+## How the research fits together
 
+| Area | What I am trying to understand | Explore |
+|---|---|---|
+| Mathematical foundations | What rules allow geometry and identifiable structures to exist and persist? | [SEFI-PY](https://github.com/JasonSEFIDEFI/SEFI-PY) |
+| Field dynamics | How do localized patterns form, evolve and interact? | [Field-model research](https://github.com/JasonSEFIDEFI/Research/blob/main/Research-Directions.md) |
+| Quantum information | How does geometry affect the encoding and recovery of information? | [Quantum recovery](https://github.com/JasonSEFIDEFI/Research/blob/main/QUANTUM-RECOVERY.md) · [QEC software](https://github.com/JasonSEFIDEFI/SEFI_QEC_Stack) |
+| Scientific computing | How can others check the mathematics and reproduce the results? | [Evidence and verification](https://github.com/JasonSEFIDEFI/Research/blob/main/EVIDENCE_REGISTER.md) |
+| Applied engineering | Can these methods inform new technologies? | [Voxel research](https://github.com/JasonSEFIDEFI/SEFI-Voxel) |
 
-I'm an industrial electrician by trade, an IT student, and an independent researcher. I've spent much of my life figuring out how things work. Now I'm applying that same curiosity to mathematics, physics, photonics, and quantum computing.
+The common thread is geometry, dynamics and information. These investigations are not yet a demonstrated unified physical theory. Some results stand independently of my original field hypotheses.
 
-I'm interested in what we can learn and what we can build with that knowledge. I don't have all the answers, and I don't pretend to. I want to contribute something useful to the advancement of human knowledge and technology.
+## Where the work stands
 
-I call this work **SEFI — Scientific Engineering and Field Integration**. You'll find my mathematics, code, experiments, manuscripts, and research ideas here, including my original Single Entity Field Interpretation hypothesis.
+- Foundational mathematics: conditional reconstruction and compatibility obstructions in a specified worldline model; persistent existence and full classification remain open.
+- Quantum recovery: a documented model-specific example where general quantum recovery outperforms every logical unitary; [frozen evidence and reproduction instructions](https://github.com/JasonSEFIDEFI/Research/blob/main/QUANTUM-RECOVERY.md).
+- Engineering: software prototypes and exploratory designs, not demonstrated physical devices.
 
-If you find something interesting, something I've overlooked, or something I've gotten wrong, I'd like to hear from you. I'm looking for people to work with, not just people who agree with me.
-
-## What I'm working on
-
-My current quantum information research investigates how encoding geometry and disturbances jointly affect optimal recovery. The mathematical results and reproducible verification scripts are available for independent evaluation.
-
-**[Geometry as a Design Principle for Scalable Quantum Error Correction](https://github.com/JasonSEFIDEFI/Research/tree/main/Geometric-QEC)** — December 2026 perspective article, prepared for faculty review. The research overview is public; the PDF deposit is pending. No peer review, institutional endorsement or demonstrated hardware scaling advantage is claimed.
+Public research records are not peer-reviewed publications. Software verification is not experimental proof. I welcome people who want to check the mathematics, challenge assumptions or collaborate.
 
 
 ## My education and where I'm headed
