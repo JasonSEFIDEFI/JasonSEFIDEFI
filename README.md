@@ -14,9 +14,9 @@ I want to understand how geometry, dynamics and information fit together, and wh
 
 ## What I am working on
 
-<p align="center"><img src="https://raw.githubusercontent.com/JasonSEFIDEFI/SEFI-PY/f437656f92f06d8948e1241a0b41bb075361ceab/research/quantum_recovery/figures/manuscript/HIGHLIGHT_geometric_quantum_recovery.png" alt="Geometric quantum recovery research graphical highlight" width="740"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/JasonSEFIDEFI/Research/54994877645af3b1de3e001b54b78e431ac64ea3/assets/geometry-aware-qec/qec-highlight.webp" alt="Geometry as a design principle for scalable quantum error correction" width="820"></p>
 
-*Graphical overview from my oscillator-mediated quantum recovery investigation; a theoretical model, not hardware.*
+*Conceptual artwork from my newest perspective on geometry-aware QEC (AI-assisted). [Read the illustrated research perspective](https://github.com/JasonSEFIDEFI/Research/blob/main/Geometric-QEC/README.md).*
 
 | Research area | A good place to begin |
 |---|---|
@@ -24,6 +24,14 @@ I want to understand how geometry, dynamics and information fit together, and wh
 | **Mathematical foundations** | [Constrained worldline research](https://github.com/JasonSEFIDEFI/SEFI-PY) — admissible geometry, compatibility and persistence |
 | **Scientific software** | [Quantum channel & decoder benchmark](https://github.com/JasonSEFIDEFI/SEFI_QEC_Stack/tree/feat/quantum-benchmark-v1/benchmark_pipeline) — standard reference models and documented tests |
 | **Engineering & education** | [Calibration workbench](https://github.com/JasonSEFIDEFI/SEFI-PY/tree/main/SEFI-PY%20Evolution/research/calibration_workbench) and [interactive Double Slit Explorer](https://github.com/JasonSEFIDEFI/SEFI-PY/tree/main/SEFI-PY%20Evolution/sim/double_slit_explorer) |
+
+## Why investigate geometry-aware quantum computing?
+
+Quantum systems need protection, measurement, decoding and control. Can choosing an encoding with its recovery strategy in mind reduce avoidable correction demands? My recent technical work establishes a bounded distinction between recovery classes, and my perspective identifies the tests needed before translating that into an engineering advantage.
+
+<p align="center"><img src="https://raw.githubusercontent.com/JasonSEFIDEFI/Research/54994877645af3b1de3e001b54b78e431ac64ea3/assets/geometry-aware-qec/qec-certified-comparison.webp" alt="Exact mathematical recovery comparison" width="720"></p>
+
+*Model-specific comparison. The unitary bound is strict, not an attained optimum; neither value is suitable for fault-tolerant computing.*
 
 ## Selected results
 
@@ -44,3 +52,7 @@ My research is independent; my BSIT is in progress. Public research deposits are
 
 ---
 [Previous README (preserved in Git history)](https://github.com/JasonSEFIDEFI/JasonSEFIDEFI/blob/6be8cc95aae09f18b2c4ae60d7f264f4ae9777aa/README.md). · [Research programme](https://github.com/JasonSEFIDEFI/Research)
+
+## Rights and attribution
+
+Profile text and portrait: author-owned rights reserved unless specifically stated; embedded figures retain source-specific rights. [Rights, image credits and licensing](https://github.com/JasonSEFIDEFI/Research/blob/main/RIGHTS_AND_LICENSING.md).
