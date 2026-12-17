@@ -35,6 +35,8 @@ Quantum systems need protection, measurement, decoding and control. Can choosing
 
 ## Selected results
 
+Explore the [Mathematical results catalogue](https://github.com/JasonSEFIDEFI/Research/blob/main/THEOREM_CATALOGUE.md) for exact results, assumptions and versioned verification references.
+
 - **Quantum recovery:** for one specified oscillator-mediated channel, general logical recovery achieves entanglement fidelity 9/32, while every logical unitary achieves strictly less than 1799/6400. [Read and reproduce](https://github.com/JasonSEFIDEFI/Research/blob/main/QUANTUM-RECOVERY.md).
 - **Stability:** an exact threshold for one uncertain switched linear system. [Theorem and certificate](https://github.com/JasonSEFIDEFI/SEFI-PY/blob/0f573a96e0842ef78ec21064ded28ec2c9f3242f/research/emergent_consciousness/math/README.md).
 - **Geometry:** conditional canonical reconstruction and compatibility analysis in a specified constrained worldline model. [Public checkpoint](https://github.com/JasonSEFIDEFI/SEFI-PY/blob/0f573a96e0842ef78ec21064ded28ec2c9f3242f/research/foundational_audit/CP098/CHECKPOINT_R29FB_2026-12-01.md).
