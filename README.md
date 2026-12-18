@@ -12,6 +12,14 @@ I want to understand how geometry, dynamics and information fit together, and wh
 
 <br clear="right">
 
+## The original SEFI hypothesis
+
+**Could the apparent multiplicity of the physical universe emerge from the geometry and dynamics of a single underlying entity?**
+
+This question originated in my proposed single-worldline interpretation of electron and positron appearances and motivates my broader investigation of geometry, distinguishable structures, interactions and stability. It remains a research hypothesis, not an established physical theory.
+
+[**Read the original hypothesis and foundational manuscripts →**](https://github.com/JasonSEFIDEFI/Research#the-original-sefi-hypothesis) · [**SEFI: The Big Picture (PDF)**](https://github.com/JasonSEFIDEFI/Research/blob/main/1.pdf)
+
 ## What I am working on
 
 <p align="center"><img src="https://raw.githubusercontent.com/JasonSEFIDEFI/Research/54994877645af3b1de3e001b54b78e431ac64ea3/assets/geometry-aware-qec/qec-highlight.webp" alt="Geometry as a design principle for scalable quantum error correction" width="820"></p>
