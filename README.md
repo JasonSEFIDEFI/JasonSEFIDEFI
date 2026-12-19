@@ -1,5 +1,15 @@
 # Jason Duran Dutton
 
+## Watch the research overview
+
+[![Play the narrated SEFI quantum error correction research explainer (2 minutes 45 seconds)](https://raw.githubusercontent.com/JasonSEFIDEFI/Research/7fabcb8a8d0f19bc72d9fab54b762d2e25f99af4/assets/video/sefi-explainer-preview.jpg)](https://github.com/JasonSEFIDEFI/Research/blob/675f12aa4424d387e153fddea8e73ac11100ae1e/assets/video/sefi_explainer_1080p30.mp4)
+
+**[▶ Watch the full 1080p video (2:45)](https://github.com/JasonSEFIDEFI/Research/blob/675f12aa4424d387e153fddea8e73ac11100ae1e/assets/video/sefi_explainer_1080p30.mp4)** · [Read the illustrated research perspective](https://github.com/JasonSEFIDEFI/Research/blob/main/Geometric-QEC/README.md) · [Reproduce the CP001–CP014 mathematics](https://github.com/JasonSEFIDEFI/SEFI-PY/tree/997957cc7fcb11343eeec53a5ceb7ec433ad4892/research/quantum_recovery/cp001-cp014)
+
+From the original geometric SEFI hypothesis to geometry-aware quantum error correction and exact, model-specific recovery certificates. This narrated introduction explains the motivation and the path toward independently testable research; practical fault tolerance remains a research goal.
+
+---
+
 <img align="right" src="assets/jason-dutton-headshot.png" width="165" alt="Jason Duran Dutton">
 
 **SEFI — Scientific Engineering and Field Integration**  
@@ -39,13 +49,13 @@ Quantum systems need protection, measurement, decoding and control. Can choosing
 
 <p align="center"><img src="https://raw.githubusercontent.com/JasonSEFIDEFI/Research/54994877645af3b1de3e001b54b78e431ac64ea3/assets/geometry-aware-qec/qec-certified-comparison.webp" alt="Exact mathematical recovery comparison" width="720"></p>
 
-*Model-specific comparison. The unitary bound is strict, not an attained optimum; neither value is suitable for fault-tolerant computing.*
+*Earlier CP001 baseline comparison. The unitary bound is strict, not an attained optimum; neither value establishes fault-tolerant computing. The stronger CP012–CP014 results are summarized below.*
 
 ## Selected results
 
 Explore the [Mathematical results catalogue](https://github.com/JasonSEFIDEFI/Research/blob/main/THEOREM_CATALOGUE.md) for exact results, assumptions and versioned verification references.
 
-- **Quantum recovery:** for one specified oscillator-mediated channel, general logical recovery achieves entanglement fidelity 9/32, while every logical unitary achieves strictly less than 1799/6400. [Read and reproduce](https://github.com/JasonSEFIDEFI/Research/blob/main/QUANTUM-RECOVERY.md).
+- **Quantum recovery:** the CP012 four-level channel has exact optimal general-recovery entanglement fidelity **17/32 = 0.53125**, with a certified advantage **greater than 0.0023337 over every logical unitary**. CP014 certifies that an advantage persists throughout the specified Gaussian broadening range under ideal matched control. [Read and reproduce](https://github.com/JasonSEFIDEFI/Research/blob/main/QUANTUM-RECOVERY.md).
 - **Stability:** an exact threshold for one uncertain switched linear system. [Theorem and certificate](https://github.com/JasonSEFIDEFI/SEFI-PY/blob/0f573a96e0842ef78ec21064ded28ec2c9f3242f/research/emergent_consciousness/math/README.md).
 - **Geometry:** conditional canonical reconstruction and compatibility analysis in a specified constrained worldline model. [Public checkpoint](https://github.com/JasonSEFIDEFI/SEFI-PY/blob/0f573a96e0842ef78ec21064ded28ec2c9f3242f/research/foundational_audit/CP098/CHECKPOINT_R29FB_2026-12-01.md).
 
