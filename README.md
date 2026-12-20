@@ -1,6 +1,22 @@
 # Jason Duran Dutton
 
-## Watch the research overview
+## Featured research — Geometry-dependent quantum recovery
+
+**Certified separation between mixed-unitary and general quantum operations**  
+Submitted to *AVS Quantum Science*, December 20, 2026 (not yet peer reviewed).
+
+<details>
+<summary><strong>▶ Open the narrated manuscript video player (3:34)</strong><br><img src="https://raw.githubusercontent.com/JasonSEFIDEFI/Research/main/assets/video/geometry-dependent-quantum-recovery-preview.jpg" alt="Geometry-dependent quantum recovery — exact optimal general-recovery fidelity 17/32 and certified gap greater than 0.0023337" width="900"></summary>
+
+https://github.com/user-attachments/assets/e73296ea-9f51-4a7f-a20d-60358bad0dcb
+
+</details>
+
+**[▶ Watch the narrated manuscript video (3:34)](https://github.com/user-attachments/assets/e73296ea-9f51-4a7f-a20d-60358bad0dcb)** · [Technical summary and reproducibility evidence](https://github.com/JasonSEFIDEFI/Research/blob/main/QUANTUM-RECOVERY.md) · [1080p MP4](https://github.com/JasonSEFIDEFI/Research/blob/main/assets/video/geometry-dependent-quantum-recovery.mp4) · [Transcript](https://github.com/JasonSEFIDEFI/Research/blob/main/assets/video/geometry-dependent-quantum-recovery-transcript.md)
+
+The study gives an exact, model-specific example in which a general quantum recovery operation achieves strictly greater entanglement fidelity than every logical unitary. It is a mathematical result, not a hardware demonstration.
+
+## Watch the broader research overview
 
 <details>
 <summary><strong>▶ Open the video player (2:45)</strong><br><img src="https://raw.githubusercontent.com/JasonSEFIDEFI/Research/7fabcb8a8d0f19bc72d9fab54b762d2e25f99af4/assets/video/sefi-explainer-preview.jpg" alt="Geometry as a design principle for scalable quantum error correction — narrated research video cover" width="960"></summary>
