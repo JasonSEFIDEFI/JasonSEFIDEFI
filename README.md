@@ -4,11 +4,11 @@
 
 **[Quantum Information Technology and Error Correction (ITQEC)](https://github.com/JasonSEFIDEFI/ITQEC)**
 
-Teach a way of thinking, not a theory to believe. I am developing a geometry-first educational pathway for IT and software students to learn quantum information through structure, transformation, symmetry, noise and recovery, supported by mathematical derivation and reproducible computation.
+I am developing a geometry-first educational pathway for IT and software students to learn quantum information through structure, transformation, symmetry, noise and recovery, supported by mathematical derivation and reproducible computation.
 
 [Explore the proposed academic program](https://github.com/JasonSEFIDEFI/ITQEC/blob/main/curriculum/PROGRAM.md) · [Faculty collaboration proposal](https://github.com/JasonSEFIDEFI/ITQEC/blob/main/docs/FACULTY_PROPOSAL.md) · [First course](https://github.com/JasonSEFIDEFI/ITQEC/blob/main/courses/ITQEC-101/SYLLABUS.md) · [Try Lab 001](https://github.com/JasonSEFIDEFI/ITQEC/tree/main/labs/001-code-subspaces)
 
-ITQEC is an independent curriculum in development; proposed degrees and courses are not institutionally approved. Established quantum information science is the foundation, and original SEFI hypotheses are optional subjects of independent investigation.
+ITQEC is an independent curriculum proposal for faculty review. Established quantum information science forms the core, with optional advanced research projects.
 
 ## Featured research — Geometry-dependent quantum recovery
 
