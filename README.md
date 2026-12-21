@@ -15,6 +15,8 @@ ITQEC is an independent curriculum proposal for faculty review. Established quan
 **Certified separation between mixed-unitary and general quantum operations**  
 Submitted to *AVS Quantum Science*, December 20, 2026 (not yet peer reviewed).
 
+This work is formulated entirely within standard quantum mechanics. Its recovery results are mathematically independent of my original SEFI, GWFM and DEFI physical hypotheses and can be reviewed and reproduced without adopting them.
+
 <details>
 <summary><strong>▶ Open the narrated manuscript video player (3:34)</strong><br><img src="https://raw.githubusercontent.com/JasonSEFIDEFI/Research/main/assets/video/geometry-dependent-quantum-recovery-preview.jpg" alt="Geometry-dependent quantum recovery — exact optimal general-recovery fidelity 17/32 and certified gap greater than 0.0023337" width="900"></summary>
 
