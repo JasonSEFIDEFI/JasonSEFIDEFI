@@ -1,5 +1,38 @@
 # Jason Duran Dutton
 
+<img align="right" src="assets/jason-dutton-headshot.png" width="165" alt="Jason Duran Dutton">
+
+**SEFI — Scientific Engineering and Field Integration**  
+Independent research · Scientific software · Mathematical physics
+
+I want to understand how geometry, dynamics and information fit together, and whether that understanding can help us build better technology. My background is in industrial electrical maintenance; I am currently studying Information Technology at American InterContinental University and developing an independent computational research programme.
+
+**[Explore the research programme →](https://github.com/JasonSEFIDEFI/Research)**  
+[Résumé (PDF)](https://github.com/JasonSEFIDEFI/CV-/blob/main/master-resume/Jason_Duran_Dutton_Master_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/jasondurandutton) · [Email](mailto:sefidefi@outlook.com)
+
+<br clear="right">
+
+## The original SEFI hypothesis
+
+**Could the apparent multiplicity of the physical universe emerge from the geometry and dynamics of a single underlying entity?**
+
+This question originated in my proposed single-worldline interpretation of electron and positron appearances and motivates my broader investigation of geometry, distinguishable structures, interactions and stability. It remains a research hypothesis, not an established physical theory.
+
+[**Read the original hypothesis and foundational manuscripts →**](https://github.com/JasonSEFIDEFI/Research#the-original-sefi-hypothesis) · [**SEFI: The Big Picture (PDF)**](https://github.com/JasonSEFIDEFI/Research/blob/main/1.pdf)
+
+## Watch the broader research overview
+
+<details>
+<summary><strong>▶ Open the video player (2:45)</strong><br><img src="https://raw.githubusercontent.com/JasonSEFIDEFI/Research/7fabcb8a8d0f19bc72d9fab54b762d2e25f99af4/assets/video/sefi-explainer-preview.jpg" alt="Geometry as a design principle for scalable quantum error correction — narrated research video cover" width="960"></summary>
+
+https://github.com/user-attachments/assets/7d7676f5-c813-4e70-bbac-3b3862abb0c6
+
+</details>
+
+**[▶ Watch the video (2:45)](https://github.com/user-attachments/assets/7d7676f5-c813-4e70-bbac-3b3862abb0c6)** · [1080p original (download)](https://github.com/JasonSEFIDEFI/Research/blob/675f12aa4424d387e153fddea8e73ac11100ae1e/assets/video/sefi_explainer_1080p30.mp4) · [Read the illustrated research perspective](https://github.com/JasonSEFIDEFI/Research/blob/main/Geometric-QEC/README.md) · [Reproduce the CP001–CP014 mathematics](https://github.com/JasonSEFIDEFI/SEFI-PY/tree/997957cc7fcb11343eeec53a5ceb7ec433ad4892/research/quantum_recovery/cp001-cp014)
+
+From the original geometric SEFI hypothesis to geometry-aware quantum error correction and exact, model-specific recovery certificates. This narrated introduction explains the motivation and the path toward independently testable research; practical fault tolerance remains a research goal.
+
 ## Priority initiative — ITQEC
 
 **[Quantum Information Technology and Error Correction (ITQEC)](https://github.com/JasonSEFIDEFI/ITQEC)**
@@ -27,41 +60,6 @@ https://github.com/user-attachments/assets/e73296ea-9f51-4a7f-a20d-60358bad0dcb
 **[▶ Watch the narrated manuscript video (3:34)](https://github.com/user-attachments/assets/e73296ea-9f51-4a7f-a20d-60358bad0dcb)** · [Technical summary and reproducibility evidence](https://github.com/JasonSEFIDEFI/Research/blob/main/QUANTUM-RECOVERY.md) · [1080p MP4](https://github.com/JasonSEFIDEFI/Research/blob/main/assets/video/geometry-dependent-quantum-recovery.mp4) · [Transcript](https://github.com/JasonSEFIDEFI/Research/blob/main/assets/video/geometry-dependent-quantum-recovery-transcript.md)
 
 The study gives an exact, model-specific example in which a general quantum recovery operation achieves strictly greater entanglement fidelity than every logical unitary. It is a mathematical result, not a hardware demonstration.
-
-## Watch the broader research overview
-
-<details>
-<summary><strong>▶ Open the video player (2:45)</strong><br><img src="https://raw.githubusercontent.com/JasonSEFIDEFI/Research/7fabcb8a8d0f19bc72d9fab54b762d2e25f99af4/assets/video/sefi-explainer-preview.jpg" alt="Geometry as a design principle for scalable quantum error correction — narrated research video cover" width="960"></summary>
-
-https://github.com/user-attachments/assets/7d7676f5-c813-4e70-bbac-3b3862abb0c6
-
-</details>
-
-**[▶ Watch the video (2:45)](https://github.com/user-attachments/assets/7d7676f5-c813-4e70-bbac-3b3862abb0c6)** · [1080p original (download)](https://github.com/JasonSEFIDEFI/Research/blob/675f12aa4424d387e153fddea8e73ac11100ae1e/assets/video/sefi_explainer_1080p30.mp4) · [Read the illustrated research perspective](https://github.com/JasonSEFIDEFI/Research/blob/main/Geometric-QEC/README.md) · [Reproduce the CP001–CP014 mathematics](https://github.com/JasonSEFIDEFI/SEFI-PY/tree/997957cc7fcb11343eeec53a5ceb7ec433ad4892/research/quantum_recovery/cp001-cp014)
-
-From the original geometric SEFI hypothesis to geometry-aware quantum error correction and exact, model-specific recovery certificates. This narrated introduction explains the motivation and the path toward independently testable research; practical fault tolerance remains a research goal.
-
----
-
-<img align="right" src="assets/jason-dutton-headshot.png" width="165" alt="Jason Duran Dutton">
-
-**SEFI — Scientific Engineering and Field Integration**  
-Independent research · Scientific software · Mathematical physics
-
-I want to understand how geometry, dynamics and information fit together, and whether that understanding can help us build better technology. My background is in industrial electrical maintenance; I am currently studying Information Technology at American InterContinental University and developing an independent computational research programme.
-
-**[Explore the research programme →](https://github.com/JasonSEFIDEFI/Research)**  
-[Résumé (PDF)](https://github.com/JasonSEFIDEFI/CV-/blob/main/master-resume/Jason_Duran_Dutton_Master_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/jasondurandutton) · [Email](mailto:sefidefi@outlook.com)
-
-<br clear="right">
-
-## The original SEFI hypothesis
-
-**Could the apparent multiplicity of the physical universe emerge from the geometry and dynamics of a single underlying entity?**
-
-This question originated in my proposed single-worldline interpretation of electron and positron appearances and motivates my broader investigation of geometry, distinguishable structures, interactions and stability. It remains a research hypothesis, not an established physical theory.
-
-[**Read the original hypothesis and foundational manuscripts →**](https://github.com/JasonSEFIDEFI/Research#the-original-sefi-hypothesis) · [**SEFI: The Big Picture (PDF)**](https://github.com/JasonSEFIDEFI/Research/blob/main/1.pdf)
 
 ## What I am working on
 
