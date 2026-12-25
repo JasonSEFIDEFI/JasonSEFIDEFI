@@ -33,15 +33,15 @@ https://github.com/user-attachments/assets/7d7676f5-c813-4e70-bbac-3b3862abb0c6
 
 From the original geometric SEFI hypothesis to geometry-aware quantum error correction and exact, model-specific recovery certificates. This narrated introduction explains the motivation and the path toward independently testable research; practical fault tolerance remains a research goal.
 
-## Priority initiative — ITQEC
+## Priority initiative — QIT
 
-**[Quantum Information Technology and Error Correction (ITQEC)](https://github.com/JasonSEFIDEFI/ITQEC)**
+**[Quantum Information Technology (QIT)](https://github.com/JasonSEFIDEFI/QIT)**
 
 I am developing a geometry-first educational pathway for IT and software students to learn quantum information through structure, transformation, symmetry, noise and recovery, supported by mathematical derivation and reproducible computation.
 
-[Explore the proposed academic program](https://github.com/JasonSEFIDEFI/ITQEC/blob/main/curriculum/PROGRAM.md) · [Faculty collaboration proposal](https://github.com/JasonSEFIDEFI/ITQEC/blob/main/docs/FACULTY_PROPOSAL.md) · [First course](https://github.com/JasonSEFIDEFI/ITQEC/blob/main/courses/ITQEC-101/SYLLABUS.md) · [Try Lab 001](https://github.com/JasonSEFIDEFI/ITQEC/tree/main/labs/001-code-subspaces)
+[Explore the proposed academic program](https://github.com/JasonSEFIDEFI/QIT/blob/main/curriculum/PROGRAM.md) · [Faculty collaboration proposal](https://github.com/JasonSEFIDEFI/QIT/blob/main/docs/FACULTY_PROPOSAL.md) · [First course](https://github.com/JasonSEFIDEFI/QIT/blob/main/courses/QIT-101/SYLLABUS.md) · [Try Lab 001](https://github.com/JasonSEFIDEFI/QIT/tree/main/labs/001-code-subspaces)
 
-ITQEC is an independent curriculum proposal for faculty review. Established quantum information science forms the core, with optional advanced research projects.
+QIT is an independent curriculum proposal for faculty review. Established quantum information science forms the core, with optional advanced research projects.
 
 ## Featured research — Geometry-dependent quantum recovery
 
