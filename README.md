@@ -12,13 +12,15 @@ I want to understand how geometry, dynamics and information fit together, and wh
 
 <br clear="right">
 
-## The original SEFI hypothesis
+## From field geometry to physical identity
 
-**The central SEFI hypothesis: the electron is a mode of a field.**
+**What makes an electron an electron? Can its identity be understood through the geometry and dynamics of a field?**
 
-Could the apparent multiplicity of the physical universe emerge from the geometry and dynamics of that field? This field-based interpretation motivates my broader investigation of geometry, distinguishable structures, interactions and stability. It remains a research hypothesis, not an established physical theory.
+Quantum field theory already describes particles as field excitations. SEFI begins with that field-based perspective and investigates a more specific question: can the electron–positron relationship be understood through conjugate phase orientations and geometric structure? More broadly, can the identity and persistence of distinguishable field modes be characterized through dynamical invariants?
 
-[**Read the original hypothesis and foundational manuscripts →**](https://github.com/JasonSEFIDEFI/Research#the-original-sefi-hypothesis) · [**SEFI: The Big Picture (PDF)**](https://github.com/JasonSEFIDEFI/Research/blob/main/1.pdf)
+This question led to three complementary research directions: geometric worldlines (GWFM), field identity and stability (SEFI), and the dynamical coupling of geometry and identity (DEFI). The aim is to turn a geometric intuition into explicit mathematics: derive what the models permit, identify what they exclude, and determine what would distinguish them experimentally. The proposed microscopic interpretation remains an open hypothesis; the quantum information results below stand independently within standard quantum mechanics.
+
+[**Explore the research origins and mathematical framework →**](https://github.com/JasonSEFIDEFI/Research/blob/main/RESEARCH_PROGRAMME.md#the-original-hypothesis) · [**SEFI: The Big Picture (PDF)**](https://github.com/JasonSEFIDEFI/Research/blob/main/1.pdf) · [Foundational manuscript archive](https://github.com/JasonSEFIDEFI/SEFI-Manuscripts)
 
 ## Watch the broader research overview
 
