@@ -14,9 +14,9 @@ I want to understand how geometry, dynamics and information fit together, and wh
 
 ## The original SEFI hypothesis
 
-**Could the apparent multiplicity of the physical universe emerge from the geometry and dynamics of a single underlying entity?**
+**The central SEFI hypothesis: the electron is a mode of a field.**
 
-This question originated in my proposed single-worldline interpretation of electron and positron appearances and motivates my broader investigation of geometry, distinguishable structures, interactions and stability. It remains a research hypothesis, not an established physical theory.
+Could the apparent multiplicity of the physical universe emerge from the geometry and dynamics of that field? This field-based interpretation motivates my broader investigation of geometry, distinguishable structures, interactions and stability. It remains a research hypothesis, not an established physical theory.
 
 [**Read the original hypothesis and foundational manuscripts →**](https://github.com/JasonSEFIDEFI/Research#the-original-sefi-hypothesis) · [**SEFI: The Big Picture (PDF)**](https://github.com/JasonSEFIDEFI/Research/blob/main/1.pdf)
 
