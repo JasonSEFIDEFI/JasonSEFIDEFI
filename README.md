@@ -12,6 +12,16 @@ I want to understand how geometry, dynamics and information fit together, and wh
 
 <br clear="right">
 
+## Current research — Geometry, Information, and the Limits of Quantum Noise Characterization
+
+**What makes an interaction a source of quantum noise?** A disturbance that changes two phases together can leave their relative phase intact; a disturbance that changes their relationship can destroy encoded coherence. Understanding that distinction motivates the current investigation of field dynamics, observable noise and information protection.
+
+The central objective is to develop a mathematical framework that determines what quantum noise information is necessary for recovery, how to obtain that information economically, and how to use it to achieve a specified computational reliability at minimum cost.
+
+The current manuscript brings together mathematical analysis, computational investigation and a proposed experimental pathway. It asks which aspects of an environment must be characterized to choose a protection strategy, rather than assuming that every microscopic detail must be reconstructed. The manuscript is prepared for private academic review; independent proof review, originality assessment and laboratory validation remain open.
+
+[Public geometric quantum noise research (QN001–QN100)](https://github.com/JasonSEFIDEFI/SEFI-PY/tree/research/geometric-quantum-noise) · [Earlier exact recovery study](https://github.com/JasonSEFIDEFI/Research/blob/main/QUANTUM-RECOVERY.md)
+
 ## From field geometry to physical identity
 
 **What makes an electron an electron? Can its identity be understood through the geometry and dynamics of a field?**
@@ -45,7 +55,7 @@ I am developing a geometry-first educational pathway for IT and software student
 
 QIT is an independent curriculum proposal for faculty review. Established quantum information science forms the core, with optional advanced research projects.
 
-## Featured research — Geometry-dependent quantum recovery
+## Earlier research milestone — Geometry-dependent quantum recovery
 
 **Certified separation between mixed-unitary and general quantum operations**  
 Submitted to *AVS Quantum Science*, December 20, 2026 (not yet peer reviewed).
